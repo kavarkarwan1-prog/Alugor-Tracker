@@ -1,12 +1,12 @@
 {
   "currency": {
     "usdToIqd": 1310,
-    "updatedAt": "2026-12-04T09:22:30.156Z"
+    "updatedAt": "2026-12-04T20:02:35.511Z"
   },
   "commodities": {
     "goldPerGramUsd": 82.5,
     "silverPerGramUsd": 0.98,
     "diamondPerCaratUsd": 4200,
-    "updatedAt": "2026-12-04T09:22:30.156Z"
+    "updatedAt": "2026-12-04T20:02:35.511Z"
   }
 }
